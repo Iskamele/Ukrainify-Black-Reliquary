@@ -27,3 +27,7 @@
 | `tools/br.py` | спільна бібліотека |
 
 Список мов вкомпільовано у гру, тому переклад займає слот французької. Гра має бути придбана.
+
+## Як долучитися
+
+Хочете долучитися до проєкту — пишіть нам: Telegram [t.me/VocalGames](https://t.me/VocalGames), пошта [vocalgames.contact@gmail.com](mailto:vocalgames.contact@gmail.com).
